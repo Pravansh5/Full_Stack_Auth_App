@@ -4,7 +4,7 @@ import { connectToDb } from './config/db.js';
 import {router} from "./routes/auth.js";
 const PORT=3000;
 const app=express();
-app.use(cors({origin:'http://localhost/5371'}))
+app.use(cors({origin:'http://localhost:5173'}))
 connectToDb();
 app.use(express.json());
 app.use("/auth",router);
